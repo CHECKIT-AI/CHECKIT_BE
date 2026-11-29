@@ -90,8 +90,8 @@ def test_missing_labels_runs_classifier_then_clause_search():
         def predict(self, text):
             assert text == "월 급여는 매월 25일 지급한다."
             return {
-                "model_id": "hur03/checkit-contract-classifier-multilabel-hard-v1",
-                "revision": "1accf527c060396c5801b044e2cebf8bedb5ac12",
+                "model_id": "rladmsgki/checkit-contract-classifier",
+                "revision": "aedfc58fa73fe5bc58a4e66a0cadaeef091fe59e",
                 "max_length": 256,
                 "labels": ["임금"],
                 "scores": [{"label": "임금", "score": 0.9332, "threshold": 0.5}],

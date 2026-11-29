@@ -50,11 +50,11 @@ class Settings(BaseSettings):
     rag_method: Literal["dense", "hybrid_rerank", "dense_bm25_top5"] = "dense_bm25_top5"
     classifier_enabled: bool = False
     classifier_model_id: str = Field(
-        default="hur03/checkit-contract-classifier-multilabel-hard-v1",
+        default="rladmsgki/checkit-contract-classifier",
         pattern=r"^[a-zA-Z0-9_.-]+/[a-zA-Z0-9_.-]+$",
     )
     classifier_revision: str = Field(
-        default="5f2a15e5fb7538c1ac0d0c12de4c65cf1c9e9e23",
+        default="aedfc58fa73fe5bc58a4e66a0cadaeef091fe59e",
         pattern=r"^[0-9a-f]{40}$",
     )
     classifier_device: Literal["auto", "cpu", "cuda", "mps"] = "cpu"
